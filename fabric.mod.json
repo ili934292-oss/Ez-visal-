@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "ezvisual",
+  "version": "${version}",
+  "name": "Ez visual",
+  "description": "A visual-only Fabric client with a configurable HUD and ClickGUI.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.ezvisual.client.EzVisualClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
