@@ -1,10 +1,31 @@
 package com.ezvisual.client;
 
-import net.fabricmc.api.ClientModInitializer;
+public class FeatureRegistry {
 
-public class EzVisualClient implements ClientModInitializer {
-    @Override
-    public void onInitializeClient() {
-        System.out.println("EZ VISUAL loaded!");
+    private static boolean visualOnlyMode = true;
+    private static boolean statusPanel = true;
+
+    public static boolean isVisualOnlyMode() {
+        return visualOnlyMode;
+    }
+
+    public static void setVisualOnlyMode(boolean enabled) {
+        visualOnlyMode = enabled;
+    }
+
+    public static boolean isStatusPanelEnabled() {
+        return statusPanel;
+    }
+
+    public static void setStatusPanelEnabled(boolean enabled) {
+        statusPanel = enabled;
+    }
+
+    public static void toggleVisualOnlyMode() {
+        visualOnlyMode = !visualOnlyMode;
+    }
+
+    public static void toggleStatusPanel() {
+        statusPanel = !statusPanel;
     }
 }
